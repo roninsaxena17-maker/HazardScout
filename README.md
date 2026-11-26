@@ -7,29 +7,29 @@ HazardScout is a robot project which inspects potentially dangerous or difficult
 
 Objectives:
 
-Create a remote control robot for HazardScout.
+- Create a remote control robot for HazardScout.
 
-Monitor temperature, humidity and gas levels in the area.
+- Monitor temperature, humidity and gas levels in the area.
 
-Detect hazards using a sensor.
+- Detect hazards using a sensor.
 
-Display readings from the sensors on a dashboard.
+- Display readings from the sensors on a dashboard.
 
-Investigate using a camera for HazardScout to inspect.
+- Investigate using a camera for HazardScout to inspect.
 
 Features:
 
-Remote control using a FS-i6 transmitter.
+- Remote control using a FS-i6 transmitter.
 
-Obstacle detection using an HC-SR04 sensor.
+- Obstacle detection using an HC-SR04 sensor.
 
-Temperature and humidity monitoring using a DHT22 sensor.
+- Temperature and humidity monitoring using a DHT22 sensor.
 
-Smoke detection using an MQ-2 sensor.
+- Smoke detection using an MQ-2 sensor.
 
-Alerts using LED and buzzer.
+- Alerts using LED and buzzer.
 
-Recording and displaying sensor data using ThingSpeak.
+- Recording and displaying sensor data using ThingSpeak.
 
 Everything is controlled and processed using an ESP32.
 
@@ -65,37 +65,37 @@ HazardScout has been created with its initial sensor system using Wokwi.
 
 This has the following components:
 
-ESP32
+- ESP32
 
-HC-SR04 Sensor
+- HC-SR04 Sensor
 
-DHT11 Sensor (temperature and humidity)
+- DHT11 Sensor (temperature and humidity)
 
-MQ-2 Sensor (gas)
+- MQ-2 Sensor (gas)
 
-LED and Buzzer.
+- LED and Buzzer.
 
 The sensor data is sent to ThingSpeak to be displayed to users in graphs and on the dashboard.
 
-ThingSpeak Dashboard
+ThingSpeak Dashboard:
 
 This is where the sensor data is stored. It displays the data from the sensors on the ESP32.
 
 The dashboard displays:
 
-Distance (cm)
+- Distance (cm)
 
-Temperature ( , C)
+- Temperature ( , C)
 
-Humidity (%)
+- Humidity (%)
 
-MQ-2 (Analog Sensor)
+- MQ-2 (Analog Sensor)
 
-Temperature (, °C)
+- Temperature (, °C)
 
-Humidity (%)
+- Humidity (%)
 
-MQ-2 analog sensor reading
+- MQ-2 analog sensor reading
 
 # CAD 
 <img width="1470" height="956" alt="Screenshot 2026-11-07 at 3 54 18 PM" src="https://github.com/user-attachments/assets/ce46be4d-70ec-41fe-b2d5-2f2ecb952766" />
