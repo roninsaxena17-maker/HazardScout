@@ -153,29 +153,26 @@ The final firmware filename and library versions still need to be documented
 
 ## Bill of materials
 
-Prices are from my earlier component list and are not verified live prices
+## Bill of Materials (BOM)
 
-| Item | Quantity | Unit or pack price (USD) | Line total (USD) | Source |
-|---|---:|---:|---:|---|
-| ESP32-CAM (planned) | 1 | $11.85 | $11.85 | [Amazon](https://amzn.in/d/05ZPeSK8) |
-| DHT11 | 1 | $3.19 | $3.19 | [Amazon](https://amzn.in/d/08O5F5yI) |
-| MQ-2 | 1 | $2.34 | $2.34 | [Amazon](https://amzn.in/d/07fVO7aY) |
-| Motor driver module | 2 | $5.43 | $10.86 | [Original listing](https://amzn.in/d/0a1G5rhU) |
-| DC geared motors with wheels (pair) | 2 pairs | $4.10 | $8.20 | [Amazon](https://amzn.in/d/038v7Nqz) |
-| Battery pack (proposed) | 1 | $6.18 | $6.18 | Pending verification |
-| DC-DC regulator | 1 | $7.57 | $7.57 | [Amazon](https://amzn.in/d/0cUM5xeF) |
-| Jumper wires | 1 set | $4.10 | $4.10 | [Amazon](https://amzn.in/d/0dcwb0vP) |
-| MPU-6050 | 1 | $2.76 | $2.76 | [Amazon](https://amzn.in/d/01SRWWcr) |
-| HC-SR04 | 1 | $2.19 | $2.19 | [Amazon](https://amzn.in/d/0eEcQ6Mr) |
-| 18650 holders (earlier list pending review) | 3 | $2.75 assumed for set | $2.75 | Pending verification |
-| Main ESP32 | 1 | TBD | TBD | TBD |
-| Mounting hardware | 1 set | TBD | TBD | TBD |
-| Chassis material and additional components | TBD | TBD | TBD | TBD |
-| **Total known estimated cost** | | | **$61.99** | |
-
-The subtotal excludes the original FlySky transmitter priced at $80.56 because phone control is now planned
-
-The motor driver listing needs to be checked against the TB6612FNG and the battery holder price is assumed to cover the set of three from the original list
+| Item | Quantity | Price | Source |
+|---|---:|---:|---|
+| ESP32-CAM | 1 | $11.85 | [Amazon](https://amzn.in/d/05ZPeSK8) |
+| DHT11 | 1 | $3.19 | [Amazon](https://amzn.in/d/08O5F5yI) |
+| MQ-2 | 1 | $2.34 | [Amazon](https://amzn.in/d/07fVO7aY) |
+| FlySky FS-i6 Transmitter and Receiver | 1 set | $80.56 | [Amazon](https://amzn.in/d/05y9W2ym) |
+| Motor driver module | 2 | $5.43 each | [Amazon](https://amzn.in/d/0a1G5rhU) |
+| DC geared motors with wheels | 2 pairs | $4.10 per pair | [Amazon](https://amzn.in/d/038v7Nqz) |
+| Battery pack | 1 | $6.18 | [Amazon](https://robomart.com/product/3-7v-3000mah-18650-rechargeable-battery-pack-with-sm-2p-plug/?srsltid=AYCX9vKMwKaT6Ouw3cUH3dxZQUJzi8WPNtV1rf0UDFbKYxyahVaqgqjiaEw) |
+| DC-DC voltage regulator | 1 | $7.57 | [Amazon](https://amzn.in/d/0cUM5xeF) |
+| Jumper wires | 1 set | $4.10 | [Amazon](https://amzn.in/d/0dcwb0vP) |
+| MPU-6050 | 1 | $2.76 | [Amazon](https://amzn.in/d/01SRWWcr) |
+| HC-SR04 | 1 | $2.19 | [Amazon](https://amzn.in/d/0eEcQ6Mr) |
+| 18650 battery holders | 3 | $2.75 per set | [Robocraze](https://robocraze.com/products/18650-3-cell-holder-charger-without-cover?variant=46868550942944&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=googleads&utm_medium=ppc&utm_campaign=24421808816&utm_content=_&utm_term=&campaignid=24421808816&adgroupid=&campaign=24421808816&gad_source=1&gad_campaignid=24427506883&gbraid=0AAAAADgHQvbZIqwAFFqlkXswWU7K56cjg&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIowBs-2tKDRjqFw-xewBpbpX6-3GQm3yDdH7xO8DtdIhNrIZ7m-sgMaAi_kEALw_wcB) |
+| Main ESP32 | 1 | $4.86 | [Robocraze](https://robocraze.com/products/esp32-development-board-with-cp2102-wifi-bluetooth-dual-core-30-pin?variant=53806381531360&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=googleads&utm_medium=ppc&utm_campaign=23882674936&utm_content=_&utm_term=&campaignid=23882674936&adgroupid=&campaign=23882674936&gad_source=4&gad_campaignid=23873099925&gbraid=0AAAAADgHQvZdCXGrO9gD1KzzCwaJhZfMn&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIqSGmBy8OHajYysARHMPFGkIM5HkaKLftqCyeufK9yGoumJ3K0ZxvAaAqagEALw_wcB) |
+| Mounting hardware | 1 set | TBD | [Amazon](https://www.amazon.in/s?k=robotics+standoff+screw+kit) |
+| Chassis material and additional components | TBD | TBD | TBD |
+| **Total known cost** | | **$147.41** | |
 
 ## Known issues
 
