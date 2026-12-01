@@ -190,8 +190,3 @@ The final firmware filename and library versions still need to be documented
 - Arduino and ESP32 documentation for firmware development
 - Fusion 360 for CAD modelling
 
-Any external code or models used will be credited here with their original sources once confirmed
-
-## Disclaimer
-
-HazardScout is an educational prototype for controlled testing and is not intended for use in actual hazardous environments or emergency response
