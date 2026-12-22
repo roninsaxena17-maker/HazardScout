@@ -1,15 +1,17 @@
-Item,Amazon buy link,Price
-ESP32 - CAM,https://amzn.in/d/05ZPeSK8,$11.85
-ESP32,https://amzn.in/d/0cCCtQW4,$6.03
-DHT11 temperature and humidity sensor,https://amzn.in/d/08O5F5yI,$3.19
-MQ-2 gas sensor module,https://amzn.in/d/07fVO7aY,$2.34
-FlySky FS-i6 transmitter with receiver ,https://amzn.in/d/05y9W2ym,$80.56
-Motor driver module,https://amzn.in/d/0a1G5rhU,$5.43
-DC geared motors (pair) with wheels,https://amzn.in/d/038v7Nqz,$4.10
-Battery pack,https://amzn.in/d/0dhKI8e7,$6.18
-DC-DC voltage regulator,https://amzn.in/d/0cUM5xeF,$7.57
-Jumper wires,https://amzn.in/d/0dcwb0vP,$4.10
-Mounting hardware,https://www.amazon.in/s?k=robotics+standoff+screw+kit,$1.8
-MPU-6050,https://amzn.in/d/01SRWWcr,$2.76
-HC-SRO4,https://amzn.in/d/0eEcQ6Mr,$2.19
-18650 lithium ion battery holder*3,https://amzn.in/d/00JDpUF2,$2.75
+
+Item,Quantity,Unit Price (USD),Total Price (USD),Amazon Buy Link
+ESP32-CAM,1,11.85,11.85,https://amzn.in/d/05ZPeSK8
+ESP32 DevKit,1,6.03,6.03,https://amzn.in/d/0cCCtQW4
+DHT11 temperature and humidity sensor,1,3.19,3.19,https://amzn.in/d/08O5F5yI
+MQ-2 gas sensor module,1,2.34,2.34,https://amzn.in/d/07fVO7aY
+FlySky FS-i6 transmitter with receiver,1,80.56,80.56,https://amzn.in/d/05y9W2ym
+TB6612FNG motor driver module,2,5.43,10.86,https://amzn.in/d/0a1G5rhU
+DC geared motors with wheels (pair),2,4.10,8.20,https://amzn.in/d/038v7Nqz
+Battery pack,1,6.18,6.18,https://amzn.in/d/0dhKI8e7
+DC-DC voltage regulator,1,7.57,7.57,https://amzn.in/d/0cUM5xeF
+Jumper wires (set),1,4.10,4.10,https://amzn.in/d/0dcwb0vP
+Mounting hardware (set),1,1.80,1.80,https://www.amazon.in/s?k=robotics+standoff+screw+kit
+MPU-6050,1,2.76,2.76,https://amzn.in/d/01SRWWcr
+HC-SR04 ultrasonic sensor,1,2.19,2.19,https://amzn.in/d/0eEcQ6Mr
+18650 lithium-ion battery holders (pack of 3),1,2.75,2.75,https://amzn.in/d/00JDpUF2
+TOTAL,,,150.38,
