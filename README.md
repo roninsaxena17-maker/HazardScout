@@ -87,25 +87,68 @@ The current build uses TB6612FNG drivers instead of BTS7960 drivers and the upda
 
 ### Earlier ESP32 pin mapping (superseded — not for current wiring)
 
-| Component               | Component pin      | ESP32 GPIO    |
-| ----------------------- | ------------------ | ------------- |
-| FlySky FS-iA6B receiver | iBUS signal        | GPIO 16 (RX2) |
-| Left BTS7960            | RPWM               | GPIO 25       |
-|                         | LPWM               | GPIO 26       |
-|                         | R_EN               | GPIO 32       |
-|                         | L_EN               | GPIO 33       |
-| Right BTS7960           | RPWM               | GPIO 27       |
-|                         | LPWM               | GPIO 14       |
-|                         | R_EN               | GPIO 19       |
-|                         | L_EN               | GPIO 23       |
-| HC-SR04                 | TRIG               | GPIO 5        |
-|                         | ECHO               | GPIO 18       |
-| DHT11                   | DATA               | GPIO 4        |
-| MQ-2                    | AO (Analog Output) | GPIO 34       |
-| MPU-6050                | SDA                | GPIO 21       |
-|                         | SCL                | GPIO 22       |
+## Pin Connections
 
-<img width="846" height="372" alt="Screenshot 2026-11-11 at 3 11 21 PM" src="https://github.com/user-attachments/assets/4ad6bee4-adf7-4a48-b704-efddb4d1ed18" />
+| Component | Component pin | ESP32 GPIO |
+|-----------|---------------|------------|
+| FlySky FS-iA6B Receiver | iBUS Signal | GPIO 36 (UART RX) |
+| Left TB6612FNG | PWMA | GPIO 33 |
+| | AIN1 | GPIO 26 |
+| | AIN2 | GPIO 25 |
+| | BIN1 | GPIO 27 |
+| | BIN2 | GPIO 14 |
+| | PWMB | GPIO 33 |
+| | STBY | 3.3V |
+| Right TB6612FNG | PWMA | GPIO 4 |
+| | AIN1 | GPIO 17 |
+| | AIN2 | GPIO 16 |
+| | BIN1 | GPIO 18 |
+| | BIN2 | GPIO 19 |
+| | PWMB | GPIO 4 |
+| | STBY | 3.3V |
+| HC-SR04 | TRIG | GPIO 32 |
+| | ECHO | GPIO 34 (Voltage Divider) |
+| DHT11 | DATA | GPIO 23 |
+| MQ-2 | AO (Analog Output) | GPIO 35 (Voltage Divider) |
+| MPU-6050 | SDA | GPIO 21 |
+| | SCL | GPIO 22 |
+
+## Power Connections
+
+| Component | Component pin | Power Supply |
+|-----------|---------------|--------------|
+| ESP32 DevKit V1 | VIN | 5V (LM2596) |
+| FlySky FS-iA6B | VCC | 5V (LM2596) |
+| Left TB6612FNG | VM | 2S Battery (7.4V nominal) |
+| | VCC | ESP32 3.3V |
+| Right TB6612FNG | VM | 2S Battery (7.4V nominal) |
+| | VCC | ESP32 3.3V |
+| HC-SR04 | VCC | 5V (LM2596) |
+| DHT11 | VCC | ESP32 3.3V |
+| MQ-2 | VCC | 5V (LM2596) |
+| MPU-6050 | VCC | ESP32 3.3V |
+| LM2596 | IN+ | 2S Battery Positive |
+| | IN- | Battery Negative |
+| All Components | GND | Common Ground |
+
+## Motor Connections
+
+| Motor Driver | Output Pins | Motor |
+|--------------|-------------|-------|
+| Left TB6612FNG | AO1, AO2 | Front Left BO Motor |
+| | BO1, BO2 | Rear Left BO Motor |
+| Right TB6612FNG | AO1, AO2 | Front Right BO Motor |
+| | BO1, BO2 | Rear Right BO Motor |
+
+## Voltage Dividers
+
+| Component | R1 (Signal to GPIO) | R2 (GPIO to GND) |
+|-----------|---------------------|------------------|
+| HC-SR04 ECHO | 1 kΩ | 1.8 kΩ |
+| MQ-2 AO | 10 kΩ | 18 kΩ |
+
+<img width="1018" height="758" alt="Screenshot 2026-12-22 at 10 34 33 PM" src="https://github.com/user-attachments/assets/07d2a319-468f-4401-bbb4-fdc708fcd71f" />
+
 
 ### ESP32-CAM reference (planned integration)
 
