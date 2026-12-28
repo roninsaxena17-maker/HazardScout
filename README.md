@@ -79,10 +79,6 @@ The dashboard is being built using HTML CSS and JavaScript and the next step is 
 
 ## Wiring documentation
 
-The original pin mapping below is kept as a record of the earlier design and is not the wiring guide for the current hardware
-
-The current build uses TB6612FNG drivers instead of BTS7960 drivers and the updated wiring diagram will be added after the connections and power system have been checked with a club mentor
-
 ## Pin Connections
 
 | Component | Component pin | ESP32 GPIO |
