@@ -111,21 +111,30 @@ The current build uses TB6612FNG drivers instead of BTS7960 drivers and the upda
 
 ## Power Connections
 
-| Component | Component pin | Power Supply |
-|-----------|---------------|--------------|
-| ESP32 DevKit V1 | VIN | 5V (LM2596) |
-| FlySky FS-iA6B | VCC | 5V (LM2596) |
-| Left TB6612FNG | VM | 2S Battery (7.4V nominal) |
-| | VCC | ESP32 3.3V |
-| Right TB6612FNG | VM | 2S Battery (7.4V nominal) |
-| | VCC | ESP32 3.3V |
-| HC-SR04 | VCC | 5V (LM2596) |
+| Component | Component Pin | Power Supply |
+|---|---|---|
+| 3S 18650 Battery Pack | Positive (+) | LM2596 IN+ |
+| 3S 18650 Battery Pack | Negative (-) | LM2596 IN- |
+| ESP32 DevKit V1 | VIN | LM2596 OUT+ (5V) |
+| FlySky FS-iA6B Receiver | VCC | LM2596 OUT+ (5V) |
+| Left TB6612FNG | VM | LM2596 OUT+ (5V) |
+| Right TB6612FNG | VM | LM2596 OUT+ (5V) |
+| Left TB6612FNG | VCC | ESP32 3.3V |
+| Right TB6612FNG | VCC | ESP32 3.3V |
+| HC-SR04 | VCC | LM2596 OUT+ (5V) |
 | DHT11 | VCC | ESP32 3.3V |
-| MQ-2 | VCC | 5V (LM2596) |
+| MQ-2 | VCC | LM2596 OUT+ (5V) |
 | MPU-6050 | VCC | ESP32 3.3V |
-| LM2596 | IN+ | 2S Battery Positive |
-| | IN- | Battery Negative |
+| LM2596 | OUT- | Common Ground |
 | All Components | GND | Common Ground |
+
+All components share a common ground to ensure stable signal communication.
+
+The LM2596 buck converter regulates the 3S battery output to 5V and supplies the electronics and motor drivers.
+
+The TB6612FNG drivers receive 5V at their VM pins to operate the 3–6V BO motors.
+
+The 3.3V logic supply is provided by the ESP32 to the TB6612FNG VCC pins and compatible sensors.
 
 ## Motor Connections
 
@@ -143,7 +152,8 @@ The current build uses TB6612FNG drivers instead of BTS7960 drivers and the upda
 | HC-SR04 ECHO | 1 kΩ | 1.8 kΩ |
 | MQ-2 AO | 10 kΩ | 18 kΩ |
 
-<img width="1018" height="758" alt="Screenshot 2026-12-22 at 10 34 33 PM" src="https://github.com/user-attachments/assets/07d2a319-468f-4401-bbb4-fdc708fcd71f" />
+<img width="778" height="576" alt="Screenshot 2026-12-28 at 6 29 15 PM" src="https://github.com/user-attachments/assets/cb0688e2-2d66-429e-b523-ff1c2f2d4b0f" />
+
 
 
 ### ESP32-CAM reference (planned integration)
