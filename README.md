@@ -226,7 +226,6 @@ The final firmware filename and library versions still need to be documented
 - The dashboard has not yet been connected to live hardware readings
 - Camera integration is incomplete
 - The MQ-2 is not a certified gas safety detector
-- The final wiring diagram and full assembly photos still need to be added
 
 ## Credits
 
