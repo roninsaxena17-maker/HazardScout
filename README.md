@@ -83,10 +83,6 @@ The original pin mapping below is kept as a record of the earlier design and is 
 
 The current build uses TB6612FNG drivers instead of BTS7960 drivers and the updated wiring diagram will be added after the connections and power system have been checked with a club mentor
 
-<!-- Add a verified current wiring diagram here -->
-
-### Earlier ESP32 pin mapping (superseded — not for current wiring)
-
 ## Pin Connections
 
 | Component | Component pin | ESP32 GPIO |
